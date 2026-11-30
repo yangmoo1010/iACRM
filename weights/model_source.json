@@ -1,0 +1,30 @@
+{
+  "checkpoint": "stages/cf24f529c94fa22cafc3/best.h5",
+  "plan": [
+    {
+      "stage": 1,
+      "lr": 0.001,
+      "dropout": 0.7,
+      "encoder_dropout": false,
+      "weight_decay": 0.0,
+      "epochs": 29
+    },
+    {
+      "stage": 2,
+      "lr": 0.0001,
+      "dropout": 0.7,
+      "encoder_dropout": false,
+      "weight_decay": 0.0001,
+      "epochs": 9
+    },
+    {
+      "stage": 3,
+      "lr": 1e-05,
+      "dropout": 0.7,
+      "encoder_dropout": false,
+      "weight_decay": 0.0001,
+      "epochs": 9
+    }
+  ],
+  "seed": 42
+}
