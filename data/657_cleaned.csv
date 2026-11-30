@@ -1,0 +1,640 @@
+drugA,drugB,count,effect,rate
+vancomycin,Imipenem,3715,2912,0.78384926
+norvancomycin,Imipenem,2802,2248,0.802284083
+vancomycin,Meropenem,1294,924,0.714064915
+vancomycin,Piperacillin sodium tazobactam sodium,1078,797,0.739332096
+vancomycin,norvancomycin,1006,682,0.677932406
+vancomycin,Fluconazole,970,686,0.707216495
+norvancomycin,Piperacillin sodium tazobactam sodium,812,610,0.751231527
+norvancomycin,Meropenem,769,559,0.726918075
+norvancomycin,Fluconazole,734,520,0.708446866
+Imipenem,Fluconazole,687,485,0.705967977
+latamoxef,vancomycin,674,546,0.810089021
+Fluconazole,Piperacillin sodium tazobactam sodium,666,464,0.696696697
+latamoxef,norvancomycin,556,450,0.809352518
+Meropenem,Fluconazole,556,379,0.681654676
+Imipenem,Moxifloxacin,537,400,0.744878957
+Imipenem,Piperacillin sodium tazobactam sodium,536,417,0.777985075
+vancomycin,Moxifloxacin,481,353,0.733887734
+Fluconazole,Moxifloxacin,429,300,0.699300699
+Piperacillin sodium tazobactam sodium,Moxifloxacin,416,321,0.771634615
+norvancomycin,Moxifloxacin,366,278,0.759562842
+Meropenem,Moxifloxacin,351,271,0.772079772
+Imipenem,Tigecycline,347,268,0.772334294
+latamoxef,Fluconazole,343,242,0.705539359
+latamoxef,Imipenem,328,255,0.777439024
+vancomycin,Levofloxacin,297,221,0.744107744
+vancomycin,Voriconazole,278,182,0.654676259
+Meropenem,Voriconazole,266,177,0.665413534
+Meropenem,Tigecycline,264,192,0.727272727
+latamoxef,Moxifloxacin,244,196,0.803278689
+Imipenem,Azithromycin,235,168,0.714893617
+Meropenem,Piperacillin sodium tazobactam sodium,227,159,0.700440529
+Imipenem,Voriconazole,227,149,0.656387665
+Imipenem,Minocycline,220,153,0.695454545
+Piperacillin sodium tazobactam sodium,Levofloxacin,220,147,0.668181818
+Meropenem,Minocycline,216,152,0.703703704
+Piperacillin sodium tazobactam sodium,Azithromycin,214,159,0.742990654
+Minocycline,Piperacillin sodium tazobactam sodium,209,152,0.727272727
+Fluconazole,Levofloxacin,209,141,0.674641148
+Minocycline,Moxifloxacin,204,158,0.774509804
+norvancomycin,Levofloxacin,202,156,0.772277228
+Tigecycline,Piperacillin sodium tazobactam sodium,201,154,0.766169154
+Imipenem,Levofloxacin,200,143,0.715
+Meropenem,Azithromycin,197,129,0.654822335
+latamoxef,Minocycline,190,143,0.752631579
+Meropenem,Linezolid,188,137,0.728723404
+vancomycin,Tigecycline,186,132,0.709677419
+Tigecycline,Fluconazole,176,125,0.710227273
+Minocycline,Fluconazole,173,117,0.676300578
+Cefoperazone sodium sulbactam sodium,vancomycin,164,120,0.731707317
+Voriconazole,Piperacillin sodium tazobactam sodium,162,110,0.679012346
+latamoxef,Meropenem,159,116,0.729559748
+Piperacillin sodium tazobactam sodium,Linezolid,152,102,0.671052632
+Ornidazole,Ceftriaxone,152,93,0.611842105
+vancomycin,Minocycline,145,94,0.648275862
+latamoxef,Azithromycin,143,102,0.713286713
+Fluconazole,Azithromycin,135,101,0.748148148
+Ceftizoxime,vancomycin,125,89,0.712
+Cefoperazone sodium sulbactam sodium,Moxifloxacin,123,86,0.699186992
+Meropenem,Levofloxacin,122,85,0.696721311
+vancomycin,Azithromycin,122,83,0.680327869
+latamoxef,Levofloxacin,120,93,0.775
+Imipenem,Meropenem,116,83,0.715517241
+Meropenem,Caspofungin acetate,114,79,0.692982456
+Fluconazole,Linezolid,112,77,0.6875
+Voriconazole,Moxifloxacin,109,65,0.596330275
+vancomycin,Caspofungin acetate,105,63,0.6
+norvancomycin,Tigecycline,100,74,0.74
+norvancomycin,Voriconazole,99,66,0.666666667
+norvancomycin,Minocycline,98,70,0.714285714
+Imipenem,Linezolid,94,67,0.712765957
+Cefoperazone sodium sulbactam sodium,Tigecycline,90,69,0.766666667
+Cefoperazone sodium sulbactam sodium,norvancomycin,88,67,0.761363636
+Ceftizoxime,norvancomycin,85,60,0.705882353
+Cefoperazone sodium sulbactam sodium,Fluconazole,84,56,0.666666667
+Cefoperazone sodium sulbactam sodium,Levofloxacin,81,59,0.728395062
+Cefoperazone sodium sulbactam sodium,Meropenem,77,45,0.584415584
+Moxifloxacin,Azithromycin,76,53,0.697368421
+latamoxef,Tigecycline,74,57,0.77027027
+Teicoplanin,Meropenem,74,55,0.743243243
+Tigecycline,Moxifloxacin,73,49,0.671232877
+Imipenem,Caspofungin acetate,72,48,0.666666667
+Meropenem,Etimicin,72,47,0.652777778
+vancomycin,Aztreonam,72,46,0.638888889
+Ceftizoxime,Imipenem,69,38,0.550724638
+Moxifloxacin,Linezolid,68,53,0.779411765
+Minocycline,Voriconazole,67,46,0.686567164
+Ceftizoxime,Fluconazole,64,47,0.734375
+Teicoplanin,Piperacillin sodium tazobactam sodium,61,42,0.68852459
+Minocycline,Levofloxacin,61,41,0.672131148
+Metronidazole,vancomycin,59,49,0.830508475
+Voriconazole,Levofloxacin,59,43,0.728813559
+Metronidazole,Tigecycline,57,44,0.771929825
+norvancomycin,Azithromycin,57,40,0.701754386
+Metronidazole,Piperacillin sodium tazobactam sodium,55,44,0.8
+Minocycline,Azithromycin,55,40,0.727272727
+Cefoperazone sodium sulbactam sodium,Imipenem,55,38,0.690909091
+Cefepime,vancomycin,55,35,0.636363636
+Teicoplanin,Fluconazole,54,46,0.851851852
+latamoxef,Piperacillin sodium tazobactam sodium,54,44,0.814814815
+Piperacillin sodium tazobactam sodium,Caspofungin acetate,54,41,0.759259259
+Tigecycline,Levofloxacin,54,39,0.722222222
+Ceftriaxone,Azithromycin,54,33,0.611111111
+latamoxef,Voriconazole,52,39,0.75
+Metronidazole,Levofloxacin,52,29,0.557692308
+Levofloxacin,Moxifloxacin,51,33,0.647058824
+Fluconazole,Aztreonam,50,35,0.7
+vancomycin,Linezolid,50,34,0.68
+Ornidazole,Cefoperazone sodium sulbactam sodium,50,29,0.58
+latamoxef,Linezolid,49,34,0.693877551
+Piperacillin sodium tazobactam sodium,Etimicin,49,26,0.530612245
+Cefoperazone sodium sulbactam sodium,Caspofungin acetate,47,35,0.744680851
+Voriconazole,Linezolid,47,28,0.595744681
+Tigecycline,Voriconazole,45,26,0.577777778
+Rifampicin,Moxifloxacin,45,25,0.555555556
+Minocycline,Amoxicillin clavulanate potassium,44,31,0.704545455
+Piperacillin sodium tazobactam sodium,Amphotericin B,43,27,0.627906977
+norvancomycin,Aztreonam,43,26,0.604651163
+Meropenem,Amphotericin B,42,32,0.761904762
+Ornidazole,Piperacillin sodium tazobactam sodium,41,35,0.853658537
+Cefoperazone sodium sulbactam sodium,Linezolid,41,28,0.682926829
+Ceftazidime,Fluconazole,41,22,0.536585366
+vancomycin,Amphotericin B,40,27,0.675
+Piperacillin sodium tazobactam sodium,Amoxicillin clavulanate potassium,39,31,0.794871795
+Fluconazole,Amphotericin B,39,24,0.615384615
+Metronidazole,Meropenem,37,30,0.810810811
+Ceftriaxone,Moxifloxacin,37,25,0.675675676
+Ceftriaxone,Minocycline,36,29,0.805555556
+Ceftizoxime,Azithromycin,36,29,0.805555556
+Piperacillin sodium tazobactam sodium,Amikacin,36,28,0.777777778
+Cefepime,Fluconazole,36,26,0.722222222
+vancomycin,Etimicin,36,19,0.527777778
+Cefoperazone sodium sulbactam sodium,Minocycline,35,31,0.885714286
+cefdinir,Piperacillin sodium tazobactam sodium,34,28,0.823529412
+Ceftriaxone,vancomycin,34,26,0.764705882
+Metronidazole,Ceftriaxone,34,24,0.705882353
+Fluconazole,Voriconazole,34,23,0.676470588
+Metronidazole,norvancomycin,33,28,0.848484848
+Cefmetazole,vancomycin,33,25,0.757575758
+Minocycline,Linezolid,32,23,0.71875
+Tigecycline,Caspofungin acetate,31,29,0.935483871
+Levofloxacin,Linezolid,31,22,0.709677419
+latamoxef,Metronidazole,29,25,0.862068966
+Ceftizoxime,Moxifloxacin,29,20,0.689655172
+Cefepime,norvancomycin,29,20,0.689655172
+Ornidazole,Imipenem,29,17,0.586206897
+Cefaclor,Piperacillin sodium tazobactam sodium,28,23,0.821428571
+Cefoperazone sodium sulbactam sodium,Piperacillin sodium tazobactam sodium,28,19,0.678571429
+Cefepime,Imipenem,28,15,0.535714286
+Metronidazole,Ornidazole,27,23,0.851851852
+norvancomycin,Caspofungin acetate,26,19,0.730769231
+Meropenem,Clindamycin phosphate,25,19,0.76
+Cefaclor,Fluconazole,25,17,0.68
+Moxifloxacin,Amikacin,25,13,0.52
+vancomycin,Rifampicin,24,18,0.75
+Moxifloxacin,Caspofungin acetate,24,16,0.666666667
+Linezolid,Aztreonam,24,14,0.583333333
+norvancomycin,Etimicin,24,13,0.541666667
+Meropenem,Rifampicin,23,18,0.782608696
+Cefepime,Moxifloxacin,23,18,0.782608696
+Cefoperazone sodium sulbactam sodium,Voriconazole,23,16,0.695652174
+Ceftazidime,vancomycin,23,16,0.695652174
+vancomycin,Amoxicillin clavulanate potassium,22,17,0.772727273
+Levofloxacin,Azithromycin,22,13,0.590909091
+Cefoperazone sodium sulbactam sodium,Azithromycin,22,13,0.590909091
+Piperacillin sodium tazobactam sodium,Fosfomycin,22,12,0.545454545
+Cefepime,Voriconazole,22,12,0.545454545
+latamoxef,Cefaclor,21,19,0.904761905
+Ceftizoxime,Piperacillin sodium tazobactam sodium,21,14,0.666666667
+Metronidazole,Fluconazole,21,12,0.571428571
+Imipenem,Fosfomycin,20,17,0.85
+Amphotericin B,Aztreonam,20,13,0.65
+norvancomycin,Linezolid,20,12,0.6
+Minocycline,Fosfomycin,19,17,0.894736842
+Caspofungin acetate,Linezolid,19,15,0.789473684
+Rifampicin,Levofloxacin,19,15,0.789473684
+Metronidazole,Imipenem,19,15,0.789473684
+vancomycin,Clindamycin phosphate,19,12,0.631578947
+Ceftazidime Avibactam sodium,Fluconazole,19,11,0.578947368
+Linezolid,Amikacin,19,11,0.578947368
+Voriconazole,Amphotericin B,19,10,0.526315789
+Cefixime,Piperacillin sodium tazobactam sodium,18,17,0.944444444
+Piperacillin sodium tazobactam sodium,Aztreonam,18,14,0.777777778
+Ceftriaxone,Fluconazole,18,13,0.722222222
+Aztreonam,Etimicin,18,13,0.722222222
+Cefepime,Azithromycin,18,12,0.666666667
+Levofloxacin,Aztreonam,18,11,0.611111111
+Tigecycline,Minocycline,18,10,0.555555556
+latamoxef,cefdinir,17,17,1.0
+Cefaclor,vancomycin,17,16,0.941176471
+Linezolid,Etimicin,17,14,0.823529412
+Piperacillin sodium tazobactam sodium,Clarithromycin,17,13,0.764705882
+Piperacillin sodium tazobactam sodium,Clindamycin phosphate,17,13,0.764705882
+Levofloxacin,Caspofungin acetate,17,12,0.705882353
+norvancomycin,Amphotericin B,17,12,0.705882353
+Levofloxacin,Amphotericin B,17,11,0.647058824
+Moxifloxacin,Aztreonam,17,9,0.529411765
+Cefaclor,norvancomycin,16,15,0.9375
+Ceftazidime,Amikacin,16,14,0.875
+latamoxef,Cefixime,16,14,0.875
+latamoxef,Cefoperazone sodium sulbactam sodium,16,14,0.875
+Ceftriaxone,Meropenem,16,13,0.8125
+Metronidazole,Linezolid,16,12,0.75
+Teicoplanin,Voriconazole,16,11,0.6875
+Ceftriaxone,norvancomycin,16,11,0.6875
+Voriconazole,Caspofungin acetate,16,9,0.5625
+Amoxicillin clavulanate potassium,Azithromycin,15,13,0.866666667
+Ceftazidime,Tigecycline,15,11,0.733333333
+Ceftriaxone,Imipenem,15,11,0.733333333
+Cefepime,Meropenem,15,11,0.733333333
+Amphotericin B,Etimicin,15,9,0.6
+latamoxef,Aztreonam,15,9,0.6
+Ornidazole,Linezolid,14,13,0.928571429
+Fluconazole,Caspofungin acetate,14,10,0.714285714
+Imipenem,Aztreonam,14,9,0.642857143
+Cefmetazole,Minocycline,14,9,0.642857143
+Ceftriaxone,Cefoperazone sodium sulbactam sodium,14,8,0.571428571
+Levofloxacin,Sulfamethoxazole,14,8,0.571428571
+norvancomycin,Clindamycin phosphate,14,8,0.571428571
+vancomycin,Fosfomycin,14,8,0.571428571
+Fluconazole,Fosfomycin,13,13,1.0
+Tigecycline,Azithromycin,13,11,0.846153846
+Metronidazole,Moxifloxacin,13,10,0.769230769
+Ceftazidime,Azithromycin,13,9,0.692307692
+Cefepime,Piperacillin sodium tazobactam sodium,13,9,0.692307692
+Cefepime,Minocycline,13,9,0.692307692
+latamoxef,Clarithromycin,13,7,0.538461538
+Minocycline,Amphotericin B,12,8,0.666666667
+Metronidazole,Voriconazole,12,7,0.583333333
+Tigecycline,Etimicin,12,7,0.583333333
+Cefoperazone sodium sulbactam sodium,Etimicin,12,7,0.583333333
+Piperacillin sodium tazobactam sodium,Sulfamethoxazole,12,7,0.583333333
+Ornidazole,vancomycin,12,7,0.583333333
+Fosfomycin,Moxifloxacin,11,10,0.909090909
+Piperacillin sodium tazobactam sodium,Ciprofloxacin,11,9,0.818181818
+Fluconazole,Amoxicillin clavulanate potassium,11,9,0.818181818
+cefdinir,Fluconazole,11,9,0.818181818
+Metronidazole,Minocycline,11,8,0.727272727
+latamoxef,Clindamycin phosphate,11,8,0.727272727
+Cefmetazole,norvancomycin,11,8,0.727272727
+Cefoperazone sodium sulbactam sodium,Amikacin,11,6,0.545454545
+norvancomycin,Amoxicillin clavulanate potassium,10,10,1.0
+Caspofungin acetate,Amphotericin B,10,9,0.9
+Ornidazole,Meropenem,10,9,0.9
+Cefixime,norvancomycin,10,9,0.9
+Cefixime,vancomycin,10,9,0.9
+Cefepime,Levofloxacin,10,8,0.8
+latamoxef,Fosfomycin,10,8,0.8
+Cefmetazole,Meropenem,10,8,0.8
+Ceftazidime,Meropenem,10,7,0.7
+Ceftazidime,Imipenem,10,7,0.7
+vancomycin,Clarithromycin,10,7,0.7
+Ceftazidime,Piperacillin sodium tazobactam sodium,10,6,0.6
+Piperacillin sodium sulbactam sodium,Etimicin,10,6,0.6
+Meropenem,Clarithromycin,10,6,0.6
+latamoxef,Amphotericin B,10,6,0.6
+Imipenem,Amoxicillin clavulanate potassium,10,6,0.6
+Cefmetazole,Moxifloxacin,9,9,1.0
+Ceftazidime Avibactam sodium,Tigecycline,9,7,0.777777778
+Amoxicillin clavulanate potassium,Linezolid,9,7,0.777777778
+Cefaclor,Imipenem,9,7,0.777777778
+Cefoperazone sodium sulbactam sodium,cefdinir,9,7,0.777777778
+Minocycline,Caspofungin acetate,9,6,0.666666667
+norvancomycin,Clarithromycin,9,6,0.666666667
+cefdinir,Levofloxacin,9,6,0.666666667
+Ornidazole,Levofloxacin,9,6,0.666666667
+Tigecycline,Clindamycin phosphate,9,6,0.666666667
+Caspofungin acetate,Etimicin,9,5,0.555555556
+Metronidazole,Aztreonam,8,7,0.875
+Imipenem,Clindamycin phosphate,8,7,0.875
+cefdinir,vancomycin,8,7,0.875
+Metronidazole,Cefixime,8,7,0.875
+Ornidazole,Etimicin,8,6,0.75
+Meropenem,Colistin,8,6,0.75
+Fluconazole,Ciprofloxacin,8,6,0.75
+Piperacillin sodium sulbactam sodium,Levofloxacin,8,6,0.75
+Teicoplanin,Aztreonam,8,5,0.625
+Ceftazidime,Levofloxacin,8,5,0.625
+Ceftazidime,Voriconazole,8,5,0.625
+Sulfamethoxazole,Amikacin,8,5,0.625
+Fosfomycin,Levofloxacin,8,5,0.625
+Voriconazole,Amoxicillin clavulanate potassium,8,5,0.625
+norvancomycin,Piperacillin sodium sulbactam sodium,8,5,0.625
+vancomycin,Piperacillin sodium sulbactam sodium,8,5,0.625
+Cefaclor,Minocycline,8,5,0.625
+Metronidazole,Caspofungin acetate,7,7,1.0
+cefdinir,Azithromycin,7,7,1.0
+Levofloxacin,Etimicin,7,6,0.857142857
+Voriconazole,Clarithromycin,7,6,0.857142857
+Fluconazole,Clindamycin phosphate,7,6,0.857142857
+cefdinir,norvancomycin,7,6,0.857142857
+Aztreonam,Azithromycin,7,5,0.714285714
+Meropenem,Nystatin,7,5,0.714285714
+Ceftizoxime,Amphotericin B,7,5,0.714285714
+Voriconazole,Piperacillin sodium sulbactam sodium,7,5,0.714285714
+Ornidazole,Fluconazole,7,5,0.714285714
+Fluconazole,Rifampicin,7,4,0.571428571
+Fluconazole,Amikacin,7,4,0.571428571
+Fluconazole,Etimicin,7,4,0.571428571
+Teicoplanin,Etimicin,7,4,0.571428571
+Imipenem,Clarithromycin,7,4,0.571428571
+Cefoperazone sodium sulbactam sodium,Clarithromycin,7,4,0.571428571
+Cefmetazole,Imipenem,7,4,0.571428571
+Metronidazole,Amikacin,6,6,1.0
+Cefaclor,Moxifloxacin,6,6,1.0
+cefdinir,Imipenem,6,6,1.0
+Cefixime,Imipenem,6,6,1.0
+Metronidazole,cefdinir,6,6,1.0
+Teicoplanin,Amphotericin B,6,5,0.833333333
+Teicoplanin,Caspofungin acetate,6,5,0.833333333
+Fosfomycin,Azithromycin,6,5,0.833333333
+cefdinir,Moxifloxacin,6,5,0.833333333
+norvancomycin,Panipenem betamipron,6,5,0.833333333
+vancomycin,Panipenem betamipron,6,5,0.833333333
+Amphotericin B,Amikacin,6,4,0.666666667
+Tigecycline,Amikacin,6,4,0.666666667
+Cefaclor,Azithromycin,6,4,0.666666667
+Meropenem,Sulfamethoxazole,6,4,0.666666667
+Cefoperazone sodium sulbactam sodium,Sulfamethoxazole,6,4,0.666666667
+vancomycin,Ciprofloxacin,6,4,0.666666667
+latamoxef,Cefmetazole,6,4,0.666666667
+Ceftizoxime,Levofloxacin,5,5,1.0
+Cefixime,Minocycline,5,5,1.0
+cefdinir,Tigecycline,5,5,1.0
+Cefaclor,Meropenem,5,5,1.0
+Ciprofloxacin,Caspofungin acetate,5,4,0.8
+Clindamycin phosphate,Caspofungin acetate,5,4,0.8
+Cefoperazone sodium sulbactam sodium,Ciprofloxacin,5,4,0.8
+Cefaclor,Levofloxacin,5,4,0.8
+Panipenem betamipron,Voriconazole,5,4,0.8
+Caspofungin acetate,Aztreonam,5,3,0.6
+Ceftriaxone,Linezolid,5,3,0.6
+Ceftazidime,Linezolid,5,3,0.6
+Ceftazidime Avibactam sodium,Moxifloxacin,5,3,0.6
+Ceftazidime Avibactam sodium,Piperacillin sodium tazobactam sodium,5,3,0.6
+Aztreonam,Clarithromycin,5,3,0.6
+Piperacillin sodium tazobactam sodium,Piperacillin sodium sulbactam sodium,5,3,0.6
+Ceftazidime,Etimicin,4,4,1.0
+Cefmetazole,Linezolid,4,4,1.0
+norvancomycin,Rifampicin,4,4,1.0
+cefdinir,Meropenem,4,4,1.0
+Voriconazole,Amikacin,4,3,0.75
+Minocycline,Amikacin,4,3,0.75
+Cefixime,Azithromycin,4,3,0.75
+Cefixime,Linezolid,4,3,0.75
+Caspofungin acetate,Sulfamethoxazole,4,3,0.75
+Minocycline,Clindamycin phosphate,4,3,0.75
+Itraconazole,Piperacillin sodium tazobactam sodium,4,3,0.75
+Ertapenem,Fluconazole,4,3,0.75
+Cefmetazole,Tigecycline,4,3,0.75
+Ornidazole,Teicoplanin,4,3,0.75
+Cefoperazone sodium sulbactam sodium,Cefuroxime sodium,4,3,0.75
+latamoxef,Ceftazidime,4,3,0.75
+Meropenem,penicillin,3,3,1.0
+Teicoplanin,Tigecycline,3,3,1.0
+cefdinir,Amphotericin B,3,3,1.0
+Ceftazidime,Ciprofloxacin,3,3,1.0
+Cefixime,Moxifloxacin,3,3,1.0
+Cefixime,Levofloxacin,3,3,1.0
+Clindamycin phosphate,Rifampicin,3,3,1.0
+Amoxicillin clavulanate potassium,Rifampicin,3,3,1.0
+cefdinir,Clindamycin phosphate,3,3,1.0
+Cefepime,Fosfomycin,3,3,1.0
+cefdinir,Minocycline,3,3,1.0
+Cefepime,Tigecycline,3,3,1.0
+Ceftizoxime,cefdinir,3,3,1.0
+Cefmetazole,Cefaclor,3,3,1.0
+Metronidazole,Azithromycin,3,2,0.666666667
+Nystatin,Caspofungin acetate,3,2,0.666666667
+Nystatin,Levofloxacin,3,2,0.666666667
+Teicoplanin,Levofloxacin,3,2,0.666666667
+Ceftriaxone,Rifampicin,3,2,0.666666667
+Ceftriaxone,Voriconazole,3,2,0.666666667
+Ceftazidime Avibactam sodium,vancomycin,3,2,0.666666667
+Azithromycin,Amikacin,3,2,0.666666667
+Ertapenem,Clarithromycin,3,2,0.666666667
+Cefminox,Aztreonam,3,2,0.666666667
+Caspofungin acetate,Colistin,3,2,0.666666667
+Clindamycin phosphate,Amphotericin B,3,2,0.666666667
+Clindamycin phosphate,Linezolid,3,2,0.666666667
+Metronidazole,Sulfamethoxazole,3,2,0.666666667
+Piperacillin sodium sulbactam sodium,Caspofungin acetate,3,2,0.666666667
+Ornidazole,Moxifloxacin,3,2,0.666666667
+Cefaclor,Fosfomycin,3,2,0.666666667
+Cefmetazole,cefdinir,3,2,0.666666667
+Ceftazidime,Aztreonam,2,2,1.0
+Ceftazidime Avibactam sodium,Aztreonam,2,2,1.0
+Ceftazidime,Amphotericin B,2,2,1.0
+Piperacillin sodium tazobactam sodium,Rifampicin,2,2,1.0
+Ceftazidime,Rifampicin,2,2,1.0
+Fluconazole,Nystatin,2,2,1.0
+Ceftazidime Avibactam sodium,Imipenem,2,2,1.0
+Clindamycin phosphate,Azithromycin,2,2,1.0
+Cefmetazole,Azithromycin,2,2,1.0
+Levofloxacin,Clarithromycin,2,2,1.0
+Ceftazidime,Clarithromycin,2,2,1.0
+Tigecycline,Colistin,2,2,1.0
+Cefepime,Linezolid,2,2,1.0
+cefdinir,Linezolid,2,2,1.0
+Ampicillin sodium sulbactam sodium,Caspofungin acetate,2,2,1.0
+Metronidazole,Ciprofloxacin,2,2,1.0
+Panipenem betamipron,Moxifloxacin,2,2,1.0
+latamoxef,Rifampicin,2,2,1.0
+Metronidazole,Amoxicillin clavulanate potassium,2,2,1.0
+Tigecycline,Ampicillin sodium sulbactam sodium,2,2,1.0
+Cefmetazole,Voriconazole,2,2,1.0
+Ertapenem,Minocycline,2,2,1.0
+Cefuroxime sodium,Tigecycline,2,2,1.0
+Cefixime,Tigecycline,2,2,1.0
+latamoxef,Cefepime,2,2,1.0
+Ceftazidime,cefdinir,2,2,1.0
+Ceftizoxime,Cefaclor,2,2,1.0
+Cefmetazole,Cefixime,2,2,1.0
+Cefoperazone sodium sulbactam sodium,Cefixime,2,2,1.0
+Cefoperazone sodium sulbactam sodium,Cefmetazole,2,2,1.0
+Cefoperazone sodium sulbactam sodium,Cefminox,2,2,1.0
+latamoxef,Ceftriaxone,2,2,1.0
+Ceftazidime Avibactam sodium,Azithromycin,1,1,1.0
+Nystatin,Aztreonam,1,1,1.0
+Nystatin,Linezolid,1,1,1.0
+penicillin,Linezolid,1,1,1.0
+Rifampicin,Caspofungin acetate,1,1,1.0
+Nystatin,Moxifloxacin,1,1,1.0
+penicillin,Levofloxacin,1,1,1.0
+Teicoplanin,Nystatin,1,1,1.0
+vancomycin,Nystatin,1,1,1.0
+Minocycline,penicillin,1,1,1.0
+vancomycin,penicillin,1,1,1.0
+Ceftazidime,Minocycline,1,1,1.0
+Ceftazidime,Teicoplanin,1,1,1.0
+Ciprofloxacin,Amikacin,1,1,1.0
+Imipenem,Amikacin,1,1,1.0
+Azithromycin,Etimicin,1,1,1.0
+penicillin,Etimicin,1,1,1.0
+Ornidazole,Azithromycin,1,1,1.0
+Rifampicin,Clarithromycin,1,1,1.0
+Amoxicillin clavulanate potassium,Clarithromycin,1,1,1.0
+Cefepime,Clarithromycin,1,1,1.0
+Cefaclor,Clarithromycin,1,1,1.0
+Ceftriaxone,Clarithromycin,1,1,1.0
+Cefepime,Aztreonam,1,1,1.0
+Cefixime,Aztreonam,1,1,1.0
+Cefmetazole,Aztreonam,1,1,1.0
+Nystatin,Colistin,1,1,1.0
+vancomycin,Colistin,1,1,1.0
+Cefixime,Amphotericin B,1,1,1.0
+Panipenem betamipron,Linezolid,1,1,1.0
+Piperacillin sodium sulbactam sodium,Sulfaquinoxaline,1,1,1.0
+norvancomycin,Sulfaquinoxaline,1,1,1.0
+vancomycin,Sulfaquinoxaline,1,1,1.0
+Moxifloxacin,Ciprofloxacin,1,1,1.0
+Tigecycline,Ciprofloxacin,1,1,1.0
+norvancomycin,Ciprofloxacin,1,1,1.0
+Ampicillin sodium sulbactam sodium,Moxifloxacin,1,1,1.0
+Cefuroxime sodium,Moxifloxacin,1,1,1.0
+Cefuroxime axetil,Moxifloxacin,1,1,1.0
+Ertapenem,Levofloxacin,1,1,1.0
+Cefmetazole,Levofloxacin,1,1,1.0
+Fosfomycin,Rifampicin,1,1,1.0
+cefdinir,Rifampicin,1,1,1.0
+Fosfomycin,Clindamycin phosphate,1,1,1.0
+Cefoperazone sodium sulbactam sodium,Fosfomycin,1,1,1.0
+Tigecycline,Amoxicillin clavulanate potassium,1,1,1.0
+cefdinir,Amoxicillin clavulanate potassium,1,1,1.0
+Piperacillin sodium tazobactam sodium,Ampicillin sodium sulbactam sodium,1,1,1.0
+Minocycline,Ampicillin sodium sulbactam sodium,1,1,1.0
+Imipenem,Ampicillin sodium sulbactam sodium,1,1,1.0
+Cefuroxime axetil,Piperacillin sodium tazobactam sodium,1,1,1.0
+cefdinir,Voriconazole,1,1,1.0
+Panipenem betamipron,Fluconazole,1,1,1.0
+Cefuroxime sodium,Fluconazole,1,1,1.0
+Cefaclor,Tigecycline,1,1,1.0
+Ceftizoxime,Tigecycline,1,1,1.0
+Cefixime,Meropenem,1,1,1.0
+Cefuroxime sodium,Imipenem,1,1,1.0
+Cefuroxime axetil,Imipenem,1,1,1.0
+Ceftazidime,norvancomycin,1,1,1.0
+Cefminox,Teicoplanin,1,1,1.0
+cefdinir,Cefepime,1,1,1.0
+Ceftazidime,Cefepime,1,1,1.0
+Ceftizoxime,Cefepime,1,1,1.0
+latamoxef,Cefuroxime axetil,1,1,1.0
+Ceftriaxone,Cefaclor,1,1,1.0
+Ceftizoxime,Cefixime,1,1,1.0
+Moxifloxacin,Amphotericin B,39,18,0.461538462
+Voriconazole,Azithromycin,37,17,0.459459459
+Imipenem,Amphotericin B,34,15,0.441176471
+Fluconazole,Clarithromycin,32,16,0.5
+Cefoperazone sodium sulbactam sodium,Amphotericin B,28,10,0.357142857
+Amoxicillin clavulanate potassium,Levofloxacin,21,9,0.428571429
+Tigecycline,Amphotericin B,20,10,0.5
+Voriconazole,Aztreonam,18,9,0.5
+Ceftazidime,Moxifloxacin,18,8,0.444444444
+Linezolid,Amphotericin B,17,7,0.411764706
+Imipenem,Rifampicin,17,7,0.411764706
+Ceftriaxone,Levofloxacin,16,8,0.5
+Ceftizoxime,Meropenem,16,7,0.4375
+Rifampicin,Amphotericin B,16,5,0.3125
+Tigecycline,Linezolid,15,7,0.466666667
+Meropenem,Aztreonam,15,5,0.333333333
+Imipenem,Etimicin,14,6,0.428571429
+Rifampicin,Azithromycin,13,6,0.461538462
+Voriconazole,Etimicin,13,6,0.461538462
+Cefoperazone sodium sulbactam sodium,Rifampicin,12,6,0.5
+Rifampicin,Amikacin,12,6,0.5
+Ceftriaxone,Piperacillin sodium tazobactam sodium,12,5,0.416666667
+Meropenem,Amoxicillin clavulanate potassium,11,5,0.454545455
+Rifampicin,Linezolid,10,5,0.5
+Voriconazole,Rifampicin,10,5,0.5
+Minocycline,Rifampicin,10,5,0.5
+Teicoplanin,Imipenem,10,5,0.5
+Voriconazole,Sulfamethoxazole,10,5,0.5
+Ornidazole,Panipenem betamipron,10,5,0.5
+Amoxicillin clavulanate potassium,Moxifloxacin,10,4,0.4
+Meropenem,Amikacin,9,4,0.444444444
+Colistin,Etimicin,9,4,0.444444444
+Ornidazole,Aztreonam,9,4,0.444444444
+Cefixime,Fluconazole,9,4,0.444444444
+Cefminox,Piperacillin sodium tazobactam sodium,9,3,0.333333333
+Cefoperazone sodium sulbactam sodium,Aztreonam,8,4,0.5
+Ceftazidime Avibactam sodium,Ceftazidime,8,4,0.5
+vancomycin,Sulfamethoxazole,8,4,0.5
+Meropenem,Fosfomycin,8,4,0.5
+Meropenem,Piperacillin sodium sulbactam sodium,8,4,0.5
+Moxifloxacin,Clarithromycin,8,3,0.375
+Minocycline,Clarithromycin,8,3,0.375
+Piperacillin sodium sulbactam sodium,Linezolid,8,3,0.375
+latamoxef,Ceftizoxime,8,3,0.375
+Metronidazole,Cefoperazone sodium sulbactam sodium,7,3,0.428571429
+Clarithromycin,Azithromycin,7,3,0.428571429
+Ornidazole,Voriconazole,7,3,0.428571429
+Linezolid,Azithromycin,6,3,0.5
+Ceftazidime,Caspofungin acetate,6,3,0.5
+Fluconazole,Sulfamethoxazole,6,3,0.5
+Tigecycline,Sulfamethoxazole,6,3,0.5
+Clindamycin phosphate,Moxifloxacin,6,3,0.5
+Aztreonam,Amikacin,6,2,0.333333333
+Levofloxacin,Amikacin,6,2,0.333333333
+norvancomycin,Fosfomycin,6,2,0.333333333
+Cefuroxime sodium,vancomycin,6,2,0.333333333
+Ornidazole,Ceftazidime,6,2,0.333333333
+Cefminox,Etimicin,6,1,0.166666667
+Tigecycline,Aztreonam,5,2,0.4
+Teicoplanin,Linezolid,5,2,0.4
+Ornidazole,Caspofungin acetate,5,2,0.4
+Piperacillin sodium sulbactam sodium,Moxifloxacin,5,2,0.4
+Tigecycline,Fosfomycin,5,2,0.4
+Cefmetazole,Piperacillin sodium tazobactam sodium,5,2,0.4
+Cefuroxime sodium,norvancomycin,5,2,0.4
+Ornidazole,norvancomycin,5,2,0.4
+Cefuroxime sodium,Meropenem,5,1,0.2
+Caspofungin acetate,Azithromycin,4,2,0.5
+vancomycin,Teicoplanin,4,2,0.5
+Ceftazidime,Cefoperazone sodium sulbactam sodium,4,2,0.5
+Etimicin,Amikacin,4,2,0.5
+Amphotericin B,Colistin,4,2,0.5
+Ornidazole,Amphotericin B,4,2,0.5
+Moxifloxacin,Sulfamethoxazole,4,2,0.5
+Ornidazole,Ciprofloxacin,4,2,0.5
+Teicoplanin,Piperacillin sodium sulbactam sodium,4,2,0.5
+Cefmetazole,Fluconazole,4,2,0.5
+Amphotericin B,Azithromycin,4,1,0.25
+vancomycin,Amikacin,4,1,0.25
+Cefepime,Caspofungin acetate,4,0,0.0
+Minocycline,Aztreonam,3,1,0.333333333
+penicillin,Moxifloxacin,3,1,0.333333333
+Piperacillin sodium tazobactam sodium,Nystatin,3,1,0.333333333
+Piperacillin sodium tazobactam sodium,Colistin,3,1,0.333333333
+Fosfomycin,Linezolid,3,1,0.333333333
+Teicoplanin,Sulfamethoxazole,3,1,0.333333333
+Cefaclor,Amoxicillin clavulanate potassium,3,1,0.333333333
+Cefminox,Piperacillin sodium sulbactam sodium,3,1,0.333333333
+Ornidazole,Piperacillin sodium sulbactam sodium,3,1,0.333333333
+Ceftizoxime,Voriconazole,3,1,0.333333333
+Teicoplanin,norvancomycin,3,1,0.333333333
+Ceftizoxime,Cefmetazole,3,1,0.333333333
+Cefoperazone sodium sulbactam sodium,Cefepime,3,0,0.0
+Voriconazole,Nystatin,2,1,0.5
+Cefoperazone sodium sulbactam sodium,Nystatin,2,1,0.5
+Caspofungin acetate,Amikacin,2,1,0.5
+Ceftriaxone,Amikacin,2,1,0.5
+Sulfamethoxazole,Etimicin,2,1,0.5
+Fosfomycin,Amphotericin B,2,1,0.5
+Piperacillin sodium sulbactam sodium,Amphotericin B,2,1,0.5
+Cefminox,Amphotericin B,2,1,0.5
+Ciprofloxacin,Linezolid,2,1,0.5
+Cefminox,Linezolid,2,1,0.5
+Clindamycin phosphate,Levofloxacin,2,1,0.5
+Cefminox,Levofloxacin,2,1,0.5
+Voriconazole,Fosfomycin,2,1,0.5
+cefdinir,Fosfomycin,2,1,0.5
+Cefoperazone sodium sulbactam sodium,Amoxicillin clavulanate potassium,2,1,0.5
+Cefaclor,Voriconazole,2,1,0.5
+Cefminox,Voriconazole,2,1,0.5
+Cefminox,Meropenem,2,1,0.5
+Cefminox,Imipenem,2,1,0.5
+Cefmetazole,Cefepime,2,1,0.5
+Tigecycline,Rifampicin,2,0,0.0
+Ceftazidime Avibactam sodium,Meropenem,2,0,0.0
+Tigecycline,Piperacillin sodium sulbactam sodium,2,0,0.0
+Ceftizoxime,Cefoperazone sodium sulbactam sodium,2,0,0.0
+Ceftriaxone,Amphotericin B,1,0,0.0
+Ceftazidime,Nystatin,1,0,0.0
+penicillin,Piperacillin sodium tazobactam sodium,1,0,0.0
+Ceftriaxone,penicillin,1,0,0.0
+Ceftazidime,Ceftriaxone,1,0,0.0
+norvancomycin,Amikacin,1,0,0.0
+Ornidazole,Amikacin,1,0,0.0
+Moxifloxacin,Etimicin,1,0,0.0
+Nystatin,Etimicin,1,0,0.0
+cefdinir,Clarithromycin,1,0,0.0
+chloramphenicol,Aztreonam,1,0,0.0
+Piperacillin sodium sulbactam sodium,Colistin,1,0,0.0
+Panipenem betamipron,Amphotericin B,1,0,0.0
+Sulfamethoxazole,Linezolid,1,0,0.0
+Itraconazole,Linezolid,1,0,0.0
+Cefaclor,Linezolid,1,0,0.0
+chloramphenicol,Linezolid,1,0,0.0
+Imipenem,Sulfamethoxazole,1,0,0.0
+norvancomycin,Sulfamethoxazole,1,0,0.0
+Ceftriaxone,Sulfamethoxazole,1,0,0.0
+cefdinir,Caspofungin acetate,1,0,0.0
+latamoxef,Caspofungin acetate,1,0,0.0
+Cefaclor,Rifampicin,1,0,0.0
+Voriconazole,Clindamycin phosphate,1,0,0.0
+Cefoperazone sodium sulbactam sodium,Clindamycin phosphate,1,0,0.0
+Ceftriaxone,Fosfomycin,1,0,0.0
+Metronidazole,Piperacillin sodium sulbactam sodium,1,0,0.0
+Cefixime,Voriconazole,1,0,0.0
+Itraconazole,Fluconazole,1,0,0.0
+Meropenem,Itraconazole,1,0,0.0
+Ornidazole,Tigecycline,1,0,0.0
+Cefminox,norvancomycin,1,0,0.0
+Cefminox,vancomycin,1,0,0.0
+Cefaclor,Cefepime,1,0,0.0
+Cefixime,Cefepime,1,0,0.0
+Ceftriaxone,Cefixime,1,0,0.0
+Metronidazole,Cefminox,1,0,0.0
+Ceftizoxime,Ceftriaxone,1,0,0.0
+Ornidazole,Ceftazidime Avibactam sodium,1,0,0.0
